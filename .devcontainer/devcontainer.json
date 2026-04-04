@@ -9,7 +9,7 @@
   // Use 'forwardPorts' to make a list of ports inside the container available locally.
   // "forwardPorts": [],
   // Use 'postCreateCommand' to run commands after the container is created.
-  "postCreateCommand": "pip install uv && uv sync",
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y ffmpeg && pip install uv && uv sync",
   // Configure tool-specific properties.
   "customizations": {
     "vscode": {
